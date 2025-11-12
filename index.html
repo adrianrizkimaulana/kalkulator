@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main-container">
+      <div id="hasil" class="hasil"></div>
+      <div class="clear-del">
+        <div id="clear" class="clear"><i class="fa-solid fa-broom"></i></div>
+        <div id="del" class="del"><i class="fa-solid fa-delete-left"></i></div>
+      </div>
+      <div class="input-container">
+        <div class="angka-container">
+          <div class="angka">1</div>
+          <div class="angka">2</div>
+          <div class="angka">3</div>
+          <div class="angka">4</div>
+          <div class="angka">5</div>
+          <div class="angka">6</div>
+          <div class="angka">7</div>
+          <div class="angka">8</div>
+          <div class="angka">9</div>
+          <div class="angka">0</div>
+          <div class="angka">00</div>
+          <div class="angka">000</div>
+        </div>
+        <div class="operator-container">
+          <div class="operator tambah">+</div>
+          <div class="operator kurang">-</div>
+          <div class="operator kali">x</div>
+          <div class="operator bagi">/</div>
+          <div id="sama-dengan" class="operator sama-dengan">=</div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let hasil = document.getElementById("hasil");
+      let angka = document.getElementsByClassName("angka");
+      let operator = document.getElementsByClassName("operator");
+      let clear = document.getElementById("clear");
+      let del = document.getElementById("del");
+      let operasi = document.getElementById("sama-dengan");
+
+      for (i = 0; i < angka.length; i++) {
+        angka[i].addEventListener("click", function () {
+          hasil.textContent += this.textContent;
+        });
+      }
+      for (i = 0; i < operator.length; i++) {
+        if (operator[i].id !== "sama-dengan") {
+          operator[i].addEventListener("click", function () {
+            hasil.textContent +=
+              this.textContent === "x" ? "*" : this.textContent;
+          });
+        }
+      }
+      clear.addEventListener("click", function () {
+        return (hasil.textContent = "");
+      });
+      del.addEventListener("click", function () {
+        return (hasil.textContent = hasil.textContent.slice(0, -1));
+      });
+      operasi.addEventListener("click", function () {
+        let hasilOperasi = hasil.textContent;
+        hasil.textContent = eval(hasilOperasi);
+      });
+    </script>
+  </body>
+</html>

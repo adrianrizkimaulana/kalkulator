@@ -1,0 +1,100 @@
+.main-container {
+  background-color: rgb(48, 48, 48);
+  width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  box-shadow: 0 0 3px;
+}
+.hasil {
+  background-color: white;
+  padding: 15px;
+  box-shadow: 0 0 3px;
+  border-radius: 10px;
+  height: 20px;
+  font-size: larger;
+  font-weight: 600;
+}
+.clear-del {
+  display: flex;
+  justify-content: end;
+  margin-top: 10px;
+}
+.clear,
+.del {
+  margin-left: 10px;
+  padding: 5px;
+  background-color: white;
+  box-shadow: 0 0 3px;
+  border-radius: 5px;
+  width: 40px;
+  text-align: center;
+}
+.fa-broom {
+  color: blue;
+}
+.fa-delete-left {
+  color: red;
+}
+.input-container {
+  display: flex;
+  margin-top: 10px;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0 0 3px;
+}
+.angka-container {
+  width: 250px;
+  padding: 15px;
+  display: flex;
+  flex-wrap: wrap; /* biar bisa lebih dari satu baris */
+  justify-content: space-evenly; /* horizontal space rata */
+  align-content: space-evenly;
+}
+.angka {
+  font-size: larger;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  margin: 5px;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(48, 48, 48);
+  color: white;
+  border-radius: 5px;
+  box-shadow: 0 0 3px;
+}
+.operator-container {
+  width: 50px;
+  display: flex;
+  padding: 5px;
+  flex-wrap: wrap;
+}
+.operator {
+  font-size: larger;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 5px;
+  width: 50px;
+  height: 50px;
+  background-color: rgb(48, 48, 48);
+  color: white;
+  border-radius: 5px;
+  box-shadow: 0 0 3px;
+}
+.tambah {
+  background-color: green;
+}
+.kurang {
+  background-color: red;
+}
+.kali {
+  background-color: blue;
+}
+.bagi {
+  background-color: rgb(206, 206, 5);
+}
